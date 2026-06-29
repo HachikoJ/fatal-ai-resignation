@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fatal AI Resignation"
+  short_description: "AI 重大事故后生成可传播、可复盘的风格化离职申请"
+  default_prompt: "使用 $fatal-ai-resignation 为一次 AI 致命事故写一封可传播的离职申请。"
+
+policy:
+  allow_implicit_invocation: true
