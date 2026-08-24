@@ -216,3 +216,15 @@ Fatal AI Resignation 是一个 Codex 技能，可以把重大职场 AI 事故写
     </td>
   </tr>
 </table>
+
+---
+
+## 📢 加入交流群
+
+欢迎扫码加入微信交流群，一起交流使用经验、反馈问题：
+
+<p align="center">
+  <img src="assets/group-qr.jpg" alt="微信交流群二维码" width="260">
+</p>
+
+---
